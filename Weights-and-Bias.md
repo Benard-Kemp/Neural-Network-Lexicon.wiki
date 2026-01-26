@@ -17,4 +17,17 @@ weights = [0.5, -1.0]
 bias = 0.1
 
 output = sum(i*w for i, w in zip(inputs, weights)) + bias
+```
+
+## Common Pitfalls
+
+* Treating bias as just another input
+* Initializing all weights to zero
+* Forgetting that bias is trainable
+
+## Related Concepts
+
+* Neuron
+* Gradient Descent
+* Backpropagation
 
