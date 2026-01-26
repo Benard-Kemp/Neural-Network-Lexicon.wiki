@@ -1,0 +1,32 @@
+# Forward Pass
+
+## Short Definition
+The forward pass is the process of sending input data through the network to produce an output.
+
+## Why It Matters
+Every prediction, evaluation, and training step begins with a forward pass.
+
+## How It Works (Conceptually)
+1. Inputs enter the first layer
+2. Each layer computes weighted sums + bias
+3. Activation functions are applied
+4. Final output is produced
+
+## Minimal Python Example
+```python
+def forward(inputs, weights, bias):
+    z = sum(i*w for i, w in zip(inputs, weights)) + bias
+    return z
+```
+
+## Common Pitfalls
+
+* Mixing forward and backward logic
+* Forgetting to store intermediate values
+* Applying activation inconsistently
+
+## Related Concepts
+
+* Neuron
+* Loss Function
+* Backpropagation
