@@ -17,3 +17,16 @@ Every neural network is built from neurons. Understanding a neuron means underst
 def neuron(inputs, weights, bias):
     return sum(x * w for x, w in zip(inputs, weights)) + bias
 ```
+
+## Common Pitfalls
+
+* Thinking neurons are intelligent by themselves
+* Confusing weights with inputs
+* Ignoring the role of bias
+
+## Related Concepts
+
+* Weights
+* Bias
+* Activation Function
+* Forward Pass
