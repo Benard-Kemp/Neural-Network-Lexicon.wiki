@@ -1,4 +1,4 @@
-## About SolveWithPython
+## About Neural Network Lexicon
 
 This Neural Network Lexicon is part of **SolveWithPython**, an educational initiative focused on learning programming and machine learning through **clear explanations, first-principles thinking, and practical Python examples**.
 
