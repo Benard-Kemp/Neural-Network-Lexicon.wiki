@@ -18,12 +18,12 @@ weight -= learning_rate * gradient
 
 ## Common Pitfalls
 
-Learning rate too high or too low
-Expecting instant convergence
-Ignoring local minima
+* Learning rate too high or too low
+* Expecting instant convergence
+* Ignoring local minima
 
 ## Related Concepts
 
-Learning Rate
-Optimization
-Loss Function
+* Learning Rate
+* Optimization
+* Loss Function
