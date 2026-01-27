@@ -18,12 +18,12 @@ learning_rate = 0.01
 
 ## Common Pitfalls
 
-Using one value forever
-Copying defaults blindly
-Ignoring schedules
+* Using one value forever
+* Copying defaults blindly
+* Ignoring schedules
 
 ## Related Concepts
 
-Gradient Descent
-Optimization
-Training Stability
+* Gradient Descent
+* Optimization
+* Training Stability
