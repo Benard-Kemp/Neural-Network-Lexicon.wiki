@@ -1,0 +1,30 @@
+# Adam Optimizer
+
+## Short Definition
+Adam combines momentum and adaptive learning rates.
+
+## Why It Matters
+Adam is widely used because it converges quickly with minimal tuning.
+
+## How It Works (Conceptually)
+- Tracks moving averages of gradients
+- Scales updates per parameter
+- Adapts step size automatically
+
+## Minimal Python Example
+```python
+m = beta1 * m + (1 - beta1) * grad
+v = beta2 * v + (1 - beta2) * (grad ** 2)
+```
+
+## Common Pitfalls
+
+* Treating Adam as universally optimal
+* Ignoring learning rate
+* Overfitting due to fast convergence
+
+## Related Concepts
+
+* Momentum
+* RMSProp
+* Optimization
