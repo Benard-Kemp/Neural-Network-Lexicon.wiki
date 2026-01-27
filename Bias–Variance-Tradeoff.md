@@ -1,0 +1,29 @@
+# Bias–Variance Tradeoff
+
+## Short Definition
+The bias–variance tradeoff describes the balance between underfitting and overfitting.
+
+## Why It Matters
+Understanding this tradeoff guides model complexity and training decisions.
+
+## How It Works (Conceptually)
+- High bias → model too simple
+- High variance → model too complex
+- Goal: minimize total error
+
+## Minimal Python Example
+```python
+total_error = bias_error + variance_error
+```
+
+## Common Pitfalls
+
+* Assuming more complexity always helps
+* Ignoring data size
+* Misdiagnosing training issues
+
+## Related Concepts
+
+* Overfitting
+* Regularization
+* Model Capacity
