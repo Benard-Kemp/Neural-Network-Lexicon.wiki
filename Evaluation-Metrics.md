@@ -1,0 +1,29 @@
+# Evaluation Metrics
+
+## Short Definition
+Evaluation metrics measure model performance beyond training loss.
+
+## Why It Matters
+Loss alone does not tell the full story.
+
+## How It Works (Conceptually)
+- Choose task-appropriate metrics
+- Evaluate on unseen data
+- Compare models fairly
+
+## Minimal Python Example
+```python
+metric = correct_predictions / total
+```
+
+## Common Pitfalls
+
+* Using the wrong metric
+* Evaluating on training data
+* Ignoring class imbalance
+
+## Related Concepts
+
+* Accuracy vs Loss
+* Model Evaluation
+* Generalization
