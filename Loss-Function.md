@@ -19,12 +19,13 @@ def mean_squared_error(y_true, y_pred):
 
 ## Common Pitfalls
 
-Using the wrong loss for the task
-Confusing loss with accuracy
-Ignoring loss scale
+* Using the wrong loss for the task
+* Confusing loss with accuracy
+* Ignoring loss scale
 
 ## Related Concepts
 
-Gradient Descent
-Backpropagation
-Optimization
+* Gradient Descent
+* Backpropagation
+* Optimization
+
