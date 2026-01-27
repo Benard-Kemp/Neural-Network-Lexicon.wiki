@@ -19,12 +19,12 @@ gradient = 2 * (prediction - target)
 
 ## Common Pitfalls
 
-Treating it as a black box
-Forgetting gradient signs
-Mixing math symbols and code
+* Treating it as a black box
+* Forgetting gradient signs
+* Mixing math symbols and code
 
 ## Related Concepts
 
-Chain Rule
-Gradients
-Optimization
+* Chain Rule
+* Gradients
+* Optimization
