@@ -16,12 +16,12 @@ gradient = prediction - target
 
 ## Common Pitfalls
 
-Ignoring gradient scale
-Confusing gradients with loss
-Forgetting to reset gradients
+* Ignoring gradient scale
+* Confusing gradients with loss
+* Forgetting to reset gradients
 
 ## Related Concepts
 
-Backpropagation
-Gradient Descent
-Learning Rate
+* Backpropagation
+* Gradient Descent
+* Learning Rate
