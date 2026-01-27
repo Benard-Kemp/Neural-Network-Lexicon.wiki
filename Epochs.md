@@ -1,0 +1,31 @@
+# Epochs
+
+## Short Definition
+An epoch is one full pass over the entire training dataset.
+
+## Why It Matters
+Training progresses over epochs, not single updates.
+
+## How It Works (Conceptually)
+- Data is processed repeatedly
+- Parameters improve gradually
+- Overfitting can occur
+
+## Minimal Python Example
+```python
+for epoch in range(epochs):
+    train()
+```
+
+
+## Common Pitfalls
+
+* Training too long
+* Confusing epochs with iterations
+* Ignoring validation loss
+
+## Related Concepts
+
+* Overfitting
+* Batches
+* Training Loop
