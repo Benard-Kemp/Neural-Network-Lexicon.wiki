@@ -14,7 +14,7 @@ Real-world systems evolve over time.
 ## Minimal Python Example
 ```python
 loss = new_task_loss + memory_loss
-```python
+```
 
 
 ## Common Pitfalls
