@@ -23,5 +23,5 @@ dz_dx = dz_dy * dy_dx
 ## Related Concepts
 
 * Backpropagation
-* Gradients
+* [Gradients](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Gradients)
 * Derivatives
