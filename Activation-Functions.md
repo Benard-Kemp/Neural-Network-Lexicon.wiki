@@ -30,6 +30,6 @@ def sigmoid(x):
 
 ## Related Concepts
 
-* Neuron
+* [Neuron](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Neuron)
 * Forward Pass
 * Vanishing Gradients
