@@ -25,7 +25,7 @@ def mean_squared_error(y_true, y_pred):
 
 ## Related Concepts
 
-* Gradient Descent
-* Backpropagation
+* [Gradient Descent](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Gradient-Descent)
+* [Backpropagation](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Backpropagation)
 * Optimization
 
