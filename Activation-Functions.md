@@ -31,5 +31,5 @@ def sigmoid(x):
 ## Related Concepts
 
 * [Neuron](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Neuron)
-* Forward Pass
+* [Forward Pass](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Forward-Pass)
 * Vanishing Gradients
