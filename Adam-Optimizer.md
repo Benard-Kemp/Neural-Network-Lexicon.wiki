@@ -25,6 +25,6 @@ v = beta2 * v + (1 - beta2) * (grad ** 2)
 
 ## Related Concepts
 
-* Momentum
-* RMSProp
+* [Momentum](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Momentum)
+* [RMSProp](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/RMSProp)
 * Optimization
