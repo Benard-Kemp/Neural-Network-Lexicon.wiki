@@ -24,7 +24,7 @@ accuracy = correct / total
 
 ## Related Concepts
 
-* Loss Function
-* Evaluation Metrics
+* [Loss Function](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Loss-Function)
+* [Evaluation Metrics](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Evaluation-Metrics)
 * Training Monitoring
 
