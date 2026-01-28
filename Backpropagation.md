@@ -25,6 +25,6 @@ gradient = 2 * (prediction - target)
 
 ## Related Concepts
 
-* Chain Rule
-* Gradients
+* [Chain Rule](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Chain-Rule)
+* [Gradients](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Gradients)
 * Optimization
