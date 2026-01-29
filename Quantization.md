@@ -3,6 +3,11 @@
 ## Short Definition
 Quantization reduces numerical precision of weights and activations.
 
+## Definition
+Quantization converts high-precision values (such as 32-bit floats) into lower-precision representations. This reduces memory usage and improves inference speed, especially on constrained hardware.
+
+Quantization is commonly applied after training, but can also be integrated during training.
+
 ## Why It Matters
 It enables faster inference and lower memory usage.
 
