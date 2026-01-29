@@ -3,6 +3,12 @@
 ## Short Definition
 A loss function measures how wrong a model’s predictions are.
 
+## Definition
+A loss function quantifies the difference between a model’s prediction and the true target value. It converts model performance into a single numerical value that training algorithms can optimize.
+
+Different tasks require different loss functions, depending on whether the goal is regression, classification, or ranking.
+
+
 ## Why It Matters
 The loss function defines what “learning” means for the network.
 
