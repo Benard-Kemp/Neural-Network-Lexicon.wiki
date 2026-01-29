@@ -30,6 +30,6 @@ weight -= learning_rate * gradient
 
 ## Related Concepts
 
-* Learning Rate
+* [Learning Rate](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Learning-Rate)
 * Optimization
-* Loss Function
+* [Loss Function](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Loss-Function)
