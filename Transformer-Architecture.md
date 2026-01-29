@@ -3,6 +3,11 @@
 ## Short Definition
 The transformer is a neural network architecture based on self-attention.
 
+## Definition
+The transformer replaces recurrence and convolution with stacked self-attention and feedforward layers. Residual connections and normalization stabilize training, allowing very deep architectures.
+
+Transformers process sequences in parallel, enabling efficient large-scale training.
+
 ## Why It Matters
 Transformers power modern language and vision models.
 
