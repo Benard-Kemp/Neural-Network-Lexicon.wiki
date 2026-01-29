@@ -29,6 +29,6 @@ archive(model_version)
 
 ## Related Concepts
 
-* Responsible AI Lifecycle
-* Model Monitoring
+* [Responsible AI Lifecycle](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Responsible-AI-Lifecycle)
+* [Model Monitoring](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Model-Monitoring)
 * Governance
