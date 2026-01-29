@@ -3,6 +3,11 @@
 ## Short Definition
 Positional encoding injects sequence order information into attention-based models.
 
+## Definition
+Because attention mechanisms are inherently order-agnostic, positional encoding provides sequence position information. This allows models to distinguish between different orderings of the same elements.
+
+Encodings can be fixed or learned and are combined with input embeddings.
+
 ## Why It Matters
 Attention alone is order-agnostic.
 
