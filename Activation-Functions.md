@@ -3,6 +3,12 @@
 ## Short Definition
 An activation function transforms a neuron’s raw output into a non-linear signal.
 
+## Definition
+Activation functions transform the raw output of a neuron into a form that allows neural networks to model complex patterns. Without activation functions, stacked layers would collapse into a single linear transformation.
+
+By applying non-linear transformations, activation functions allow networks to approximate highly complex functions and decision boundaries.
+
+
 ## Why It Matters
 Without activation functions, neural networks collapse into simple linear models and cannot learn complex patterns.
 
