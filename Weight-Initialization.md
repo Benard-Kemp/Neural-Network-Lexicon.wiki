@@ -3,6 +3,11 @@
 ## Short Definition
 Weight initialization defines starting values for model parameters.
 
+## Definition
+Weight initialization defines the initial values of weights before training begins. Proper initialization helps maintain stable gradient flow and accelerates convergence.
+
+Poor initialization can lead to vanishing or exploding gradients, especially in deep networks.
+
 ## Why It Matters
 Poor initialization can prevent learning entirely.
 
