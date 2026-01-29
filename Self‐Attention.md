@@ -4,9 +4,9 @@
 Self-attention relates elements within the same input sequence to each other.
 
 ## Definition
-The attention mechanism computes how strongly different parts of an input should influence each other when producing an output. Instead of processing all inputs equally, attention assigns higher importance to elements that are more relevant for the current prediction.
+Self-attention allows each element in a sequence to attend to all other elements, including itself. Queries, keys, and values are derived from the same input, enabling contextualized representations.
 
-This allows models to dynamically select information rather than compressing everything into a fixed representation.
+This mechanism captures long-range dependencies efficiently without recurrence.
 
 ## Why It Matters
 It enables models to capture long-range dependencies efficiently.
