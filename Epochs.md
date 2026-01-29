@@ -32,6 +32,6 @@ for epoch in range(epochs):
 
 ## Related Concepts
 
-* Overfitting
+* [Overfitting](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Overfitting)
 * Batches
-* Training Loop
+* [Training Loop](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Training-Loop)
