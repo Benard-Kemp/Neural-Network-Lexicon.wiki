@@ -3,6 +3,11 @@
 ## Short Definition
 Attention allows a model to focus on the most relevant parts of its input when making predictions.
 
+## Definition
+The attention mechanism computes how strongly different parts of an input should influence each other when producing an output. Instead of processing all inputs equally, attention assigns higher importance to elements that are more relevant for the current prediction.
+
+This allows models to dynamically select information rather than compressing everything into a fixed representation.
+
 ## Why It Matters
 Attention improves performance on sequence tasks by avoiding information bottlenecks.
 
