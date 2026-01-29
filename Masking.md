@@ -3,6 +3,11 @@
 ## Short Definition
 Masking prevents models from attending to certain inputs.
 
+## Definition
+Masking prevents models from attending to invalid, padded, or future elements. It ensures correct learning behavior in variable-length sequences and autoregressive models.
+
+Masks are applied to attention scores before normalization.
+
 ## Why It Matters
 It handles padding, causality, and missing data.
 
