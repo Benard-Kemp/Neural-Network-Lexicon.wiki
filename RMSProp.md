@@ -3,6 +3,11 @@
 ## Short Definition
 RMSProp adapts learning rates based on recent gradient magnitudes.
 
+## Definition
+RMSProp scales parameter updates by the running average of squared gradients. This prevents large gradients from destabilizing training and allows smaller gradients to have meaningful impact.
+
+It is particularly effective for non-stationary or noisy objectives.
+
 ## Why It Matters
 It stabilizes training when gradients vary widely.
 
