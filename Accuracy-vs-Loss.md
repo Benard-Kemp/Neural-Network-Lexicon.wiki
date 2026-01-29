@@ -3,6 +3,11 @@
 ## Short Definition
 Accuracy measures correctness; loss measures error magnitude.
 
+## Definition
+Accuracy indicates how often predictions are correct, while loss quantifies how wrong predictions are. Loss functions provide smooth signals for optimization, whereas accuracy is often non-differentiable and unsuitable for training.
+
+Both metrics are necessary but serve different purposes.
+
 ## Why It Matters
 Optimizing accuracy directly often fails during training.
 
