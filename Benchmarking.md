@@ -29,6 +29,6 @@ score = evaluate(model, benchmark_data)
 
 ## Related Concepts
 
-* Evaluation Metrics
-* Reproducibility
+* [Evaluation Metrics](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Evaluation-Metrics)
+* [Reproducibility](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Reproducibility)
 * Model Comparison
