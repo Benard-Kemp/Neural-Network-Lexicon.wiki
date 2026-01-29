@@ -3,6 +3,11 @@
 ## Short Definition
 Sparse neural networks use fewer connections than dense networks.
 
+## Definition
+Sparse neural networks deliberately reduce the number of non-zero connections between neurons. By enforcing sparsity, models become more efficient, interpretable, and sometimes more robust.
+
+Sparsity can be applied during or after training.
+
 ## Why It Matters
 They reduce computation, memory usage, and improve interpretability.
 
