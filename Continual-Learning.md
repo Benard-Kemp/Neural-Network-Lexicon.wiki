@@ -3,6 +3,11 @@
 ## Short Definition
 Continual learning enables models to learn new tasks without forgetting old ones.
 
+## Definition
+Continual learning allows models to acquire new knowledge without forgetting previously learned tasks. Unlike traditional training, learning occurs incrementally as new data arrives.
+
+This addresses the problem of catastrophic forgetting.
+
 ## Why It Matters
 Real-world systems evolve over time.
 
