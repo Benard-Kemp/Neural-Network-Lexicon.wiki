@@ -3,6 +3,11 @@
 ## Short Definition
 Backpropagation computes how each weight and bias contributes to the loss.
 
+## Definition
+Backpropagation is an algorithm that determines how each weight and bias contributes to the loss. It works by propagating error information backward through the network using the chain rule.
+
+This process enables efficient training of deep networks by systematically computing gradients for all parameters.
+
 ## Why It Matters
 Without backpropagation, neural networks cannot learn.
 
