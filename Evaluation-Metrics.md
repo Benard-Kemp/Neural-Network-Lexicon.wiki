@@ -3,6 +3,11 @@
 ## Short Definition
 Evaluation metrics measure model performance beyond training loss.
 
+## Definition
+Evaluation metrics quantify how well a model performs on unseen data. Unlike loss functions, metrics are often task-specific and designed for human interpretation.
+
+Choosing the right metric is crucial for meaningful evaluation.
+
 ## Why It Matters
 Loss alone does not tell the full story.
 
