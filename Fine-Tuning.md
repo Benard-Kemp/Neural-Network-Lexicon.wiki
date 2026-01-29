@@ -32,6 +32,6 @@ learning_rate = 0.0001
 
 ## Related Concepts
 
-* Transfer Learning
-* Learning Rate Schedules
+* [Transfer Learning](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Transfer-Learning)
+* [Learning Rate Schedules](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Learning-Rate-Schedules)
 * Generalization
