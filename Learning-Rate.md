@@ -4,6 +4,12 @@
 ## Short Definition
 The learning rate controls how large each update step is during training.
 
+## Definition
+The learning rate determines how much model parameters change in response to gradients. It directly affects training speed and stability.
+
+Choosing an appropriate learning rate is critical: too small leads to slow learning, too large leads to divergence.
+
+
 ## Why It Matters
 A poor learning rate can prevent learning entirely.
 
