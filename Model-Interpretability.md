@@ -3,6 +3,11 @@
 ## Short Definition
 Model interpretability is the ability to understand why a model makes a prediction.
 
+## Definition
+Model interpretability focuses on understanding how inputs influence outputs. Rather than treating models as black boxes, interpretability techniques aim to reveal feature importance, decision paths, or sensitivity.
+
+This is critical in high-stakes or regulated applications.
+
 ## Why It Matters
 Interpretable models build trust and enable debugging.
 
