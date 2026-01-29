@@ -3,6 +3,11 @@
 ## Short Definition
 Transfer learning reuses knowledge from a pre-trained model for a new task.
 
+## Definition
+Transfer learning leverages models trained on large datasets to solve related tasks with less data. Instead of learning features from scratch, the model starts from weights that already encode useful representations.
+
+This approach is widely used in vision, language, and speech tasks.
+
 ## Why It Matters
 It drastically reduces training time and data requirements.
 
