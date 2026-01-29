@@ -3,6 +3,11 @@
 ## Short Definition
 Weights determine how important each input is, while the bias shifts the output independently of the inputs.
 
+## Definition
+Weights determine how strongly each input influences a neuron’s output. A large weight amplifies an input, while a small or negative weight reduces or reverses its effect. Bias allows the neuron to produce non-zero outputs even when all inputs are zero.
+
+During training, learning consists almost entirely of adjusting weights and biases so that predictions better match the target values.
+
 ## Why It Matters
 Learning in neural networks is primarily the process of adjusting weights and biases to reduce error.
 
