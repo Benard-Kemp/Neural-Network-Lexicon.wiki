@@ -29,6 +29,6 @@ total_error = bias_error + variance_error
 
 ## Related Concepts
 
-* Overfitting
-* Regularization
-* Model Capacity
+* [Overfitting](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Overfitting)
+* [Regularization](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Regularization)
+* [Model Capacity](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Model-Capacity)
