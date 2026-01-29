@@ -3,6 +3,11 @@
 ## Short Definition
 Convolutional neural networks are specialized neural networks designed for grid-like data such as images.
 
+## Definition
+Convolutional neural networks (CNNs) are designed to process data with spatial structure, most commonly images. Instead of connecting every input to every neuron, CNNs exploit local connectivity and weight sharing to detect visual patterns efficiently.
+
+By stacking convolutional layers, CNNs learn hierarchical representations, from simple edges and textures to complex objects and scenes.
+
 ## Why It Matters
 CNNs drastically reduce parameter count while preserving spatial structure.
 
