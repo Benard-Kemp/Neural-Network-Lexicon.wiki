@@ -3,6 +3,12 @@
 ## Short Definition
 The forward pass is the process of sending input data through the network to produce an output.
 
+## Definition
+The forward pass is the process by which input data flows through the network layer by layer to produce predictions. Each layer applies its weights, bias, and activation function before passing results to the next layer.
+
+Every training step and every prediction begins with a forward pass.
+
+
 ## Why It Matters
 Every prediction, evaluation, and training step begins with a forward pass.
 
