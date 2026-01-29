@@ -3,6 +3,12 @@
 ## Short Definition
 Batching defines how many training samples are processed before updating model parameters.
 
+## Definition
+Batching determines how training data is grouped when computing gradients. In batch training, the entire dataset is used for each update, while mini-batch training uses smaller subsets of data. Stochastic training updates parameters using a single sample at a time.
+
+The choice of batch size affects training stability, speed, and memory usage.
+
+
 ## Why It Matters
 Batch size affects training speed, stability, and generalization.
 
