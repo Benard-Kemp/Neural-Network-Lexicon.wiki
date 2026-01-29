@@ -29,6 +29,6 @@ feature_map = convolve(input, kernel)
 
 ## Related Concepts
 
-* CNNs
+* [CNNs](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Convolutional-Neural-Networks)
 * Convolution
 * Pooling
