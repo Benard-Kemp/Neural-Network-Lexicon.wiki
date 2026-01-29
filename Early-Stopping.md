@@ -3,6 +3,11 @@
 ## Short Definition
 Early stopping halts training when validation performance stops improving.
 
+## Definition
+Early stopping is a training control technique that stops optimization once the model’s performance on validation data stops improving. Rather than training for a fixed number of epochs, the process is terminated based on observed generalization behavior.
+
+This prevents the model from continuing to fit noise in the training data.
+
 ## Why It Matters
 It prevents overfitting without modifying the model architecture.
 
