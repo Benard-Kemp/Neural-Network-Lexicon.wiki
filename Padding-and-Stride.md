@@ -3,6 +3,11 @@
 ## Short Definition
 Padding adds borders to inputs; stride controls kernel movement.
 
+## Definition
+Padding adds artificial borders to inputs, while stride determines how far the kernel moves at each step. Together, they control the spatial resolution and receptive field of convolutional layers.
+
+Careful selection of padding and stride preserves important information while managing computational cost.
+
 ## Why It Matters
 They determine output size and receptive field.
 
