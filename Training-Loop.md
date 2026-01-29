@@ -3,6 +3,11 @@
 ## Short Definition
 The training loop orchestrates forward passes, loss computation, and updates.
 
+## Definition
+The training loop orchestrates forward passes, loss computation, backpropagation, and parameter updates. It defines how data flows through the model during training and how learning progresses over time.
+
+A correct training loop is essential for reliable results.
+
 ## Why It Matters
 A correct training loop is essential for learning.
 
