@@ -3,6 +3,11 @@
 ## Short Definition
 Adam combines momentum and adaptive learning rates.
 
+## Definition
+Adam (Adaptive Moment Estimation) tracks both the average gradient and the average squared gradient for each parameter. This allows it to adjust learning rates individually while maintaining momentum-like behavior.
+
+Adam is widely used because it performs well with minimal tuning across many tasks.
+
 ## Why It Matters
 Adam is widely used because it converges quickly with minimal tuning.
 
