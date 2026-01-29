@@ -3,6 +3,11 @@
 ## Short Definition
 A dense layer connects every input neuron to every output neuron.
 
+## Definition
+In a dense layer, each output neuron receives input from all neurons in the previous layer. This structure allows the layer to combine features freely, making dense layers highly expressive.
+
+Dense layers are typically used near the output of networks where abstract features must be combined for final predictions.
+
 ## Why It Matters
 Dense layers are the foundation of most neural networks.
 
