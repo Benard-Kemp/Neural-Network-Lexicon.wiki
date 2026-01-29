@@ -3,6 +3,11 @@
 ## Short Definition
 Residual connections add layer inputs directly to their outputs.
 
+## Definition
+Residual connections allow information to bypass transformation layers by adding the original input to the layer’s output. This helps preserve gradient flow and enables training of very deep networks.
+
+They effectively allow layers to learn corrections rather than full transformations.
+
 ## Why It Matters
 They enable training of very deep networks.
 
