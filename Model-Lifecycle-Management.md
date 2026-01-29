@@ -23,12 +23,12 @@ archive(model_version)
 
 ## Common Pitfalls
 
-Forgetting model retirement
-Lack of ownership
-No update strategy
+* Forgetting model retirement
+* Lack of ownership
+* No update strategy
 
 ## Related Concepts
 
-Responsible AI Lifecycle
-Model Monitoring
-Governance
+* Responsible AI Lifecycle
+* Model Monitoring
+* Governance
