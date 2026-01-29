@@ -1,5 +1,12 @@
+# Gradients
+
 ## Short Definition
 A gradient measures how much a parameter affects the loss.
+
+## Definition
+A gradient indicates the direction and magnitude of change needed to reduce loss. Each weight and bias in a neural network has an associated gradient that describes how sensitive the loss is to that parameter.
+
+Gradients are the signals that drive learning during training.
 
 ## Why It Matters
 Gradients tell the network how to improve.
