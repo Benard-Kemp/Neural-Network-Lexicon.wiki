@@ -3,6 +3,11 @@
 ## Short Definition
 Hidden layers are layers between input and output that transform data representations.
 
+## Definition
+Hidden layers sit between the input and output layers of a neural network. Each hidden layer learns a new representation of the data, progressively transforming raw inputs into more abstract features.
+
+Depth allows networks to build hierarchical understanding, but also introduces training challenges.
+
 ## Why It Matters
 They enable neural networks to learn complex, hierarchical features.
 
