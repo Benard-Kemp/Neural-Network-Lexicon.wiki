@@ -3,6 +3,12 @@
 ## Short Definition
 An epoch is one full pass over the entire training dataset.
 
+## Definition
+During training, data is processed repeatedly over multiple epochs. Each epoch allows the model to refine its parameters based on the entire dataset.
+
+Learning typically improves gradually across epochs until convergence or overfitting occurs.
+
+
 ## Why It Matters
 Training progresses over epochs, not single updates.
 
