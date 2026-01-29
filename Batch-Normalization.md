@@ -30,6 +30,6 @@ normalized = (x - batch_mean) / batch_std
 
 ## Related Concepts
 
-* Normalization
+* [Normalization](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Normalization)
 * Training Stability
 * Deep Networks
