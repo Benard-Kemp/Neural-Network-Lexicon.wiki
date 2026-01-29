@@ -3,6 +3,11 @@
 ## Short Definition
 The bias–variance tradeoff describes the balance between underfitting and overfitting.
 
+## Definition
+The bias–variance tradeoff describes how model errors arise from two competing sources. High-bias models are too simple and fail to capture patterns, while high-variance models are too complex and fit noise.
+
+Effective model design seeks a balance that minimizes total generalization error.
+
 ## Why It Matters
 Understanding this tradeoff guides model complexity and training decisions.
 
