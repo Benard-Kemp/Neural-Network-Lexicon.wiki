@@ -3,6 +3,11 @@
 ## Short Definition
 Pruning removes unimportant weights or neurons from a neural network.
 
+## Definition
+Pruning reduces model size by eliminating weights or neurons that contribute little to performance. This simplifies the model while preserving most of its predictive power.
+
+Pruning can be applied during training or as a post-training optimization step.
+
 ## Why It Matters
 It reduces model size and improves efficiency.
 
