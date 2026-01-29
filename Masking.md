@@ -30,6 +30,6 @@ if mask[i] == 0:
 
 ## Related Concepts
 
-* Self-Attention
-* Sequence Models
+* [Self-Attention](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Self%E2%80%90Attention)
+* [Sequence Models](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Sequence-Models)
 * Transformers
