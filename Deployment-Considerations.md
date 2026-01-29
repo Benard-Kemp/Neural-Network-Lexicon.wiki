@@ -3,6 +3,11 @@
 ## Short Definition
 Deployment considerations cover how models behave outside training environments.
 
+## Definition
+Deployment considerations include performance, reliability, scalability, and monitoring of models outside the training environment. Real-world data often differs from training data, requiring ongoing evaluation.
+
+Successful deployment treats models as living systems, not static artifacts.
+
 ## Why It Matters
 A good training model can fail in production.
 
