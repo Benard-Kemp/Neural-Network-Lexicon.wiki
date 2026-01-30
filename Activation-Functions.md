@@ -27,6 +27,7 @@ import math
 def sigmoid(x):
     return 1 / (1 + math.exp(-x))
 ```
+👉 Run the full example: [examples/03_activation_functions/sigmoid.py](https://github.com/Benard-Kemp/Neural-Network-Lexicon/blob/main/examples/03_activation_functions/sigmoid.py)
 
 ## Common Pitfalls
 
