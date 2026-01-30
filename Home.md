@@ -44,7 +44,7 @@ You can use this lexicon in three main ways:
 If you are new to neural networks, start here:
 
 ### Core Concepts
-- Neuron  
+- [Neuron](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Neuron)  
 - Weights and Bias  
 - Activation Functions  
 - Forward Pass  
