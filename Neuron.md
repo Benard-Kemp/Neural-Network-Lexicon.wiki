@@ -24,7 +24,7 @@ def neuron(inputs, weights, bias):
     return sum(x * w for x, w in zip(inputs, weights)) + bias
 ```
 👉 Run the full example:
-examples/01_neuron/basic_neuron.py
+[examples/01_neuron/basic_neuron.py](https://github.com/Benard-Kemp/Neural-Network_lexicon/blob/main/examples/01_neuron/basic_neuron.py)
 
 ## Common Pitfalls
 
