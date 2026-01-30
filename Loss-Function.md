@@ -22,6 +22,8 @@ The loss function defines what “learning” means for the network.
 def mean_squared_error(y_true, y_pred):
     return (y_true - y_pred) ** 2
 ```
+👉 Run the full example:
+[examples/05_loss_function/mse.py](https://github.com/Benard-Kemp/Neural-Network-Lexicon/blob/main/examples/05_loss_function/mse.py)
 
 ## Common Pitfalls
 
