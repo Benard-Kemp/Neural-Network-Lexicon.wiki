@@ -22,7 +22,7 @@ It is the engine that drives learning in neural networks.
 weight -= learning_rate * gradient
 ```
 👉 Run the full example:
-[examples/06_gradients_and_updates/mse_gradients.py](https://github.com/Benard-Kemp/Neural-Network-Lexicon/blob/main/examples/06_gradients_and_updates/mse_gradients.py)
+[examples/06_gradients_and_updates/mse_gradients.py](https://github.com/Benard-Kemp/Neural-Network-Lexicon/blob/main/examples/06_gradients_and_updates/mse_gradient.py)
 
 ## Common Pitfalls
 
