@@ -60,8 +60,8 @@ If you are new to neural networks, start here:
 
 ### Architectures (Later)
 - Dense (Fully Connected) Networks  
-- Convolutional Neural Networks (CNNs)  
-- Recurrent Neural Networks (RNNs)  
+- [Convolutional Neural Networks (CNNs)](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Convolutional-Neural-Networks)
+- [Recurrent Neural Networks (RNNs)](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Recurrent-Neural-Networks)  
 - Transformers  
 
 ---
