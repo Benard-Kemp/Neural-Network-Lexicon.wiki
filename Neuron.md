@@ -23,6 +23,8 @@ Every neural network is built from neurons. Understanding a neuron means underst
 def neuron(inputs, weights, bias):
     return sum(x * w for x, w in zip(inputs, weights)) + bias
 ```
+👉 Run the full example:
+examples/01_neuron/basic_neuron.py
 
 ## Common Pitfalls
 
