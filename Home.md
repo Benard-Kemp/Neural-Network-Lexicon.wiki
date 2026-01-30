@@ -45,11 +45,11 @@ If you are new to neural networks, start here:
 
 ### Core Concepts
 - [Neuron](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Neuron)  
-- Weights and Bias  
-- Activation Functions  
-- Forward Pass  
-- Loss Functions  
-- Backpropagation  
+- [Weights and Bias](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Weights-and-Bias)  
+- [Activation Functions](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Activation-Functions)  
+- [Forward Pass](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Forward-Pass)  
+- [Loss Functions](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Loss-Function)  
+- [Backpropagation](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Backpropagation)
 
 ### Training Fundamentals
 - Gradient Descent  
