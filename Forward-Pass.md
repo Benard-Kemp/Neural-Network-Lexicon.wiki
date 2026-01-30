@@ -24,6 +24,8 @@ def forward(inputs, weights, bias):
     z = sum(i*w for i, w in zip(inputs, weights)) + bias
     return z
 ```
+👉 Run the full example:
+[examples/04_forward_pass/forward_pass.py](https://github.com/Benard-Kemp/Neural-Network-Lexicon/blob/main/examples/04_forward_pass/forward_pass.py)
 
 ## Common Pitfalls
 
