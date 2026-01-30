@@ -52,11 +52,11 @@ If you are new to neural networks, start here:
 - [Backpropagation](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Backpropagation)
 
 ### Training Fundamentals
-- Gradient Descent  
-- Learning Rate  
+- [Gradient Descent](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Gradient-Descent)  
+- [Learning Rate](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Learning-Rate)  
 - Batches and Epochs  
-- Overfitting vs Underfitting  
-- Regularization  
+- [Overfitting](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Overfitting) vs Underfitting  
+- [Regularization](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Regularization)  
 
 ### Architectures (Later)
 - Dense (Fully Connected) Networks  
