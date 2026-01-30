@@ -25,7 +25,7 @@ output = sum(i*w for i, w in zip(inputs, weights)) + bias
 ```
 
 👉 Run the full example:
-[examples/02_weights_and_bias/weights_and_bias.py](https://github.com/Benard-Kemp/Neural-Network-Lexicon/blob/main/examples/02_weights_and_bias/weighted_sum.py)
+[examples/02_weights_and_bias/weighted_sum.py](https://github.com/Benard-Kemp/Neural-Network-Lexicon/blob/main/examples/02_weights_and_bias/weighted_sum.py)
 
 ## Common Pitfalls
 
