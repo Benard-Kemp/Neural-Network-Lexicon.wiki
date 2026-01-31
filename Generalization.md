@@ -33,15 +33,15 @@ test_accuracy = 0.72  # poor generalization
 
 ## Common Pitfalls
 
-Equating training accuracy with learning
-Evaluating on training data only
-Ignoring distribution shifts
-Over-optimizing hyperparameters on the test set
+* Equating training accuracy with learning
+* Evaluating on training data only
+* Ignoring distribution shifts
+* Over-optimizing hyperparameters on the test set
 
 ## Related Concepts
 
-Overfitting
-Underfitting
-Bias–Variance Tradeoff
-Regularization
-Train / Validation / Test Split
+* Overfitting
+* Underfitting
+* Bias–Variance Tradeoff
+* Regularization
+* Train / Validation / Test Split
