@@ -31,5 +31,5 @@ accuracy = correct / total
 
 * [Loss Function](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Loss-Function)
 * [Evaluation Metrics](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Evaluation-Metrics)
-* Training Monitoring
+* [Training Monitoring](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Training-Monitoring)
 
