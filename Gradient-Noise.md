@@ -1,6 +1,3 @@
-## Gradient Noise
-
-```markdown
 # Gradient Noise
 
 ## Short Definition
