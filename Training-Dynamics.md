@@ -46,10 +46,10 @@ for epoch in range(epochs):
 
 ## Related Concepts
 
-* Learning Dynamics
-* Training Monitoring
-* Gradient Descent
-* Optimization
-* Overfitting
-* Underfitting
-* Generalization
+* [Learning Dynamics](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Learning-Dynamics)
+* [Training Monitoring](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Training-Monitoring)
+* [Gradient Descent](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Gradient-Descent)
+* [Optimization](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Optimization)
+* [Overfitting](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Overfitting)
+* [Underfitting](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Underfitting)
+* [Generalization](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Generalization)
