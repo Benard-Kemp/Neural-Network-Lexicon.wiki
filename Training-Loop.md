@@ -34,6 +34,6 @@ for epoch in range(epochs):
 
 ## Related Concepts
 
-* Epochs
-* Backpropagation
+* [Epochs](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Epochs)
+* [Backpropagation](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Backpropagation)
 * Optimization
