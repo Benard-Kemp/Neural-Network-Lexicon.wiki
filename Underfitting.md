@@ -41,11 +41,10 @@ val_accuracy = 0.54  # both low → underfitting
 
 ## Related Concepts
 
-* Generalization
-* Overfitting
-* Bias–Variance Tradeoff
-* Model Capacity
-* Regularization
-
-Training Dynamics
+* [Generalization](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Generalization)
+* [Overfitting](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Overfitting)
+* [Bias–Variance Tradeoff](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Bias%E2%80%93Variance-Tradeoff)
+* [Model Capacity](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Model-Capacity)
+* [Regularization](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Regularization)
+* [Training Dynamics](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Training-Dynamics)
 
