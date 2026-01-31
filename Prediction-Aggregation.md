@@ -30,6 +30,6 @@ final = sum(preds) / len(preds)
 
 ## Related Concepts
 
-* Ensemble Methods
-* Uncertainty Estimation
-* Output Layers
+* [Ensemble Methods](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Ensemble-Methods)
+* [Uncertainty Estimation](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Uncertainty-Estimation)
+* [Output Layers](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Output-Layers)
