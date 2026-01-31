@@ -42,5 +42,4 @@ confidence = max(predicted_probs)
 * Uncertainty Estimation
 * Calibration
 * Out-of-Distribution Detection
-
-Prediction Aggregation
+* Prediction Aggregation
