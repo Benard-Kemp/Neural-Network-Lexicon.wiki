@@ -42,10 +42,10 @@ param = param - learning_rate * gradient
 
 ## Related Concepts
 
-* Gradient Descent
-* Loss Functions
-* Backpropagation
-* Training Dynamics
-* Learning Rate
-* Optimizers
-* Generalization
+* [Gradient Descent](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Gradient-Descent)
+* [Loss Functions](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Loss-Function)
+* [Backpropagation](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Backpropagation)
+* [Training Dynamics](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Training-Dynamics)
+* [Learning Rate](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Learning-Rate)
+* [Optimizers](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Optimizers)
+* [Generalization](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Generalization)
