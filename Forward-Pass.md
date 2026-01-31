@@ -35,6 +35,6 @@ def forward(inputs, weights, bias):
 
 ## Related Concepts
 
-* Neuron
-* Loss Function
-* Backpropagation
+* [Neuron](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Neuron)
+* [Loss Function](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Loss-Function)
+* [Backpropagation](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Backpropagation)
