@@ -42,9 +42,9 @@ print(f"epoch={epoch}, train_loss={train_loss}, val_loss={val_loss}")
 
 ## Related Concepts
 
-* Learning Dynamics
-* Early Stopping
-* Overfitting
+* [Learning Dynamics](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Learning-Dynamics)
+* [Early Stopping](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Early-Stopping)
+* [Overfitting](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Overfitting)
 * Underfitting
 * Experiment Tracking
-* Model Monitoring
+* [Model Monitoring](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Model-Monitoring)
