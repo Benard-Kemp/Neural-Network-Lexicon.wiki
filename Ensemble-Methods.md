@@ -29,6 +29,6 @@ prediction = mean(model_preds)
 
 ## Related Concepts
 
-* Model Robustness
-* Uncertainty Estimation
-* Generalization
+* [Model Robustness](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Model-Robustness)
+* [Uncertainty Estimation](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Uncertainty-Estimation)
+* [Generalization](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Generalization)
