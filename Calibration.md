@@ -29,6 +29,6 @@ calibrated_prob = temperature_scale(logits)
 
 ## Related Concepts
 
-* Uncertainty Estimation
-* Evaluation Metrics
-* Reliability Diagrams
+* [Uncertainty Estimation](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Uncertainty-Estimation)
+* [Evaluation Metrics](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Evaluation-Metrics)
+* [Reliability Diagrams](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Reliability-Diagrams)
