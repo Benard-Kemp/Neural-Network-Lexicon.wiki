@@ -39,7 +39,7 @@ confidence = max(predicted_probs)
 
 ## Related Concepts
 
-* Uncertainty Estimation
-* Calibration
-* Out-of-Distribution Detection
-* Prediction Aggregation
+* [Uncertainty Estimation](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Uncertainty-Estimation)
+* [Calibration](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Calibration)
+* [Out-of-Distribution Detection](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Out%E2%80%90of%E2%80%90Distribution-Detection)
+* [Prediction Aggregation](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Prediction-Aggregation)
