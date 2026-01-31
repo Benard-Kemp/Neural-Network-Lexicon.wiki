@@ -31,6 +31,6 @@ if abs(weight) < threshold:
 
 ## Related Concepts
 
-* Sparse Neural Networks
+* [Sparse Neural Networks](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Sparse-Neural-Networks)
 * Model Compression
 * Efficiency
