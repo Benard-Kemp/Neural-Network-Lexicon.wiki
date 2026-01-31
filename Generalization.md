@@ -40,8 +40,8 @@ test_accuracy = 0.72  # poor generalization
 
 ## Related Concepts
 
-* Overfitting
+* [Overfitting](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Overfitting)
 * Underfitting
-* Bias–Variance Tradeoff
-* Regularization
-* Train / Validation / Test Split
+* [Bias–Variance Tradeoff](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Bias%E2%80%93Variance-Tradeoff)
+* [Regularization](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Regularization)
+* [Train / Validation / Test Split](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Train--Validation-Test-Split)
