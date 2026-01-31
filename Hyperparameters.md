@@ -43,10 +43,10 @@ epochs = 50
 
 ## Related Concepts
 
-* Optimization
-* Optimizers
-* Learning Rate
-* Batch Size
-* Training Dynamics
-* Generalization
-* Hyperparameter Optimization
+* [Optimization](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Optimization)
+* [Optimizers](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Optimizers)
+* [Learning Rate](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Learning-Rate)
+* [Batch Size](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Batch-Size)
+* [Training Dynamics](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Training-Dynamics)
+* [Generalization](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Generalization)
+* [Hyperparameter Optimization](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Hyperparameter-Optimization)
