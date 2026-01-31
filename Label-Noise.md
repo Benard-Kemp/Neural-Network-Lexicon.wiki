@@ -28,7 +28,7 @@ y_true = [0, 1, 0, 1, 0]  # one label is wrong
 
 ## Related Concepts
 
-* Generalization
+* [Generalization](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Generalization)
 * Robustness
-* Regularization
-* Loss Functions
+* [Regularization](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Regularization)
+* [Loss Functions](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Loss-Function)
