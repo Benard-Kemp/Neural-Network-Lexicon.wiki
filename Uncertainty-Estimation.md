@@ -31,4 +31,4 @@ uncertainty = entropy(predicted_probs)
 
 * Calibration
 * [Bayesian Neural Networks](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Bayesian-Neural-Networks)
-* Model Confidence
+* [Model Confidence](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Model-Confidence)
