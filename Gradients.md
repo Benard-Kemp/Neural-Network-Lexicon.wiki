@@ -29,6 +29,6 @@ gradient = prediction - target
 
 ## Related Concepts
 
-* Backpropagation
-* Gradient Descent
-* Learning Rate
+* [Backpropagation](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Backpropagation)
+* [Gradient Descent](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Gradient-Descent)
+* [Learning Rate](https://github.com/Benard-Kemp/Neural-Network-Lexicon/wiki/Learning-Rate)
